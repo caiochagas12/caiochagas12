@@ -14,7 +14,7 @@ An open-source CRM adaptation focused on reliable AI-assisted customer service. 
 
 **Stack:** Node.js, TypeScript, React, SQLite, Docker.
 
-### [Stride Fitness Agent](https://github.com/caiochagas12/stride-fitness-agent)
+### [Stride Fitness Agent](https://github.com/caiochagas12/stride)
 
 A local-first workout tracker with AI-assisted analysis, offline submission recovery, deterministic record queries, and user-approved training proposals.
 
